@@ -1,6 +1,6 @@
 <p>
     <picture>
-      <img alt="Skills" src="https://ibb.co/vCWVYsNT/skill-repo-light_2x.png" width="369">
+      <img alt="Skills" src="https://i.ibb.co/GfDnTsZ8/65051-E2-B-5-F1-D-454-D-AD63-9-A8-ED1814341.png" width="369">
     </picture>
   </a>
 </p>
